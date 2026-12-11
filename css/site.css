@@ -444,6 +444,14 @@ form.finder .btn{height:46px;min-height:46px;width:100%}
 .pricechip strong{white-space:nowrap}
 .side .btn{display:flex;justify-content:center;width:100%}
 .hero2 h1{font-size:clamp(38px,5.4vw,74px)}
+.pagehero{background:#0c2f3d}
+.pagehero::before{display:none}
+.hero2 .sea,.hero2 .yacht,.hero2 .eyebrow{display:none}
+.top{background:#0a2a36;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
+.pricechip,.glass{background:rgba(255,255,255,.07)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}
+form.finder{background:rgba(7,32,40,.72);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
+.card,.stats>div{box-shadow:0 1px 2px rgba(12,47,61,.08)}
+.pagehero .fig{box-shadow:none;border:0}
 .chips [aria-selected=true]{background:var(--sea);border-color:var(--sea);color:#fff}
 .chipsm{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:2px 0 0}
 .chipsm li{font-size:12.5px;background:#e3f4ef;color:#0a5a52;border-radius:999px;padding:3px 10px}
