@@ -103,4 +103,9 @@ if(n.getMonth()===0&&n.getDate()>2){const x=$('.xbar');if(x)x.hidden=true}
 const ck=$('#clock');if(ck){const tick=()=>{ck.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'America/Cancun',hour:'2-digit',minute:'2-digit'})+' Cancún'};tick();setInterval(tick,30000)}
 /* arrivals board flap (once) */
 if(!RM&&$('.board')){const A='ABCDEFGHIJKLMNOPRSTUVWXYZ';$$('.flap').forEach((el,i)=>{const fin=el.textContent;let k=0;const id=setInterval(()=>{k++;el.textContent=fin.split('').map((c,j)=>j<k-i*2||c===' '?c:A[(k*7+j*5+i*3)%A.length]).join('');if(k-i*2>=fin.length){el.textContent=fin;clearInterval(id)}},55)})}
+
+/* analytics events: no cookies; Vercel Web Analytics (window.va) if enabled, plus a DOM event */
+const ev=(n,o)=>{try{window.va&&window.va('event',Object.assign({name:n},o||{}));document.dispatchEvent(new CustomEvent('arribo:event',{detail:Object.assign({name:n},o||{})}))}catch(_){}};
+document.addEventListener('click',e=>{const a=e.target.closest('a,button');if(!a)return;if(a.hasAttribute('data-rq'))ev('request_open',{page:document.body.dataset.page});else if(a.href&&a.href.indexOf('t.me/')>-1)ev('telegram_click',{page:document.body.dataset.page});else if(a.href&&a.href.indexOf('wa.me')>-1)ev('whatsapp_click',{page:document.body.dataset.page})});
+document.addEventListener('submit',e=>{if(e.target.matches('form[data-lead]'))ev('request_submit',{page:document.body.dataset.page})},true);
 })();
