@@ -487,4 +487,7 @@ footer .cols a{text-decoration:none}
 footer .cols a:hover{text-decoration:underline}
 @media (max-width:980px){.zone,.before{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr 1fr}.bar{display:none}}
 @media (max-width:640px){form.finder{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr}}
+.cta-inline{margin:26px 0;padding:20px 22px;border-radius:18px;background:#e3f4ef;border:1px solid #b8e2d8;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;justify-content:space-between}
+.cta-inline p{margin:0;max-width:46ch;color:var(--ink)}
+@media (max-width:980px){.pagehero.has-img .wrap{grid-template-columns:1fr}.pagehero .fig{display:block;margin-top:6px;aspect-ratio:16/10}.pagehero h1{font-size:clamp(28px,7.4vw,38px)}}
 @media (prefers-reduced-motion:reduce){dialog.sheet[open]{animation:none}}
