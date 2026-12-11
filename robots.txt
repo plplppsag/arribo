@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arribotravel.vercel.app/sitemap.xml
